@@ -76,6 +76,8 @@ Recalculated from the files in `data/`. The dashboard's totals, category values 
 
 | File | Purpose |
 |---|---|
+| `reports/Superstore_Sales_Analysis_Presentation.pptx` | Presentation (PowerPoint) |
+| `reports/Superstore_Sales_Analysis_Report.docx` | Written report (Word) |
 | `Superstore_Sales_Report.pdf` | PDF export of the Power BI dashboard |
 | `data/` | The four Ocean View sales workbooks: 2016 to 2019, 2020, 2021 and 2022 |
 | `assets/superstore_dashboard.png` | Image of the dashboard used above |
